@@ -1,0 +1,24 @@
+name: driving_rule_app
+description: A simple Flutter app that displays driving rules.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+  flutter: ">=3.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/general.json
+    - assets/data/sign.json
+    - assets/data/priority.json
+    - assets/data/technique.json
+    - assets/data/emergency.json
+    - assets/icons/
+    - assets/sign/
